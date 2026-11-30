@@ -1,0 +1,59 @@
+{
+  "after_snapshot": {
+    "content_hash": "79f72d90be255e757d2ae58fef25a187d89650940d7214c5d64afa1f7122e391",
+    "extract": "Pillar 01\nData\nWhen you understand the why, you stop guessing and start knowing.\nMost parenting advice skips the most important question: why is this happening? For outside-the-box kids, behavior is never random. It’s information about what their nervous system is carrying, what they can’t manage right now, and what they need.\nWhen you understand your child’s sensory profile and how their nervous system handles the day, everything shifts. You stop asking “Why won’t they just listen?” and start asking “What is their body telling me right now?”\nThat shift, from frustration to curiosity, is where real change begins.",
+    "fetched_at": "2026-11-30T19:52:05.356215Z",
+    "snapshot_id": "5ce48e3f2224091b56325c0b",
+    "source_type": "static",
+    "url": "https://www.kinspirehealth.com/precision-parenting"
+  },
+  "analysis_status": "pending",
+  "before_snapshot": {
+    "content_hash": "a51eaeedc6366e8a71e39256ae5db673467a77a184394b9d4ed425713068caf3",
+    "extract": "01\nData\nUnderstand the \"why\" behind your child's behavior.\nPRECISION PARENTING™\nGrounded in occupational therapy and neuropsychology. Powered by AI that creates everything just for your family. So the framework never stays theoretical. It becomes specific, evolving guidance that belongs only to you.\nStart for freeWHY OUTSIDE-THE-BOX KIDS NEED THEIR OWN FRAMEWORK\nThat's not defiance. That's a nervous system that was never accounted for.\nOutside-the-box kids aren't wired the way most parenting books assume. Their nervous systems feel more, process differently, and need more support navigating the ordinary demands of daily life. A transition that another child barely notices can send their system into overdrive. A correction that lands cleanly for a neurotypical kid can escalate into a full shutdown.\nEvery major parenting approach — gentle parenting, behaviorism, reward-based systems — was built around a neurotypical developmental baseline. None of them were built around the nervous system science that outside-the-box kids actually need.\nPrecision Parenting™ is the first framework built entirely for parents raising outside-the-box kids.\nTHE CORE BELIEF\nMost parenting approaches start with the behavior — what the child did, what the parent should do in response. Precision Parenting™ starts one step earlier. It asks: What is this child's body and brain actually responding to right now? What sensory input is overwhelming their system? What regulatory demand is beyond their capacity in this moment?\nWhen you can answer those questions, the behavior stops feeling random. The meltdown makes sense. The refusal makes sense. The shutdown makes sense. And when behavior makes sense, you can respond with intention instead of reaction — and build toward something instead of just surviving the moment.\nTHE FIVE PILLARS\nThe foundation behind everything Kinspire teaches — and what we come back to as we support your family.\n01\nUnderstand the \"why\" behind your child's behavior.\n02\nStrengthen your relationship with your child.\n03\nSupport your child's body and mind in everyday functioning.\n04\nAdjust support based on your child's capacity.\n05\nValue small wins over perfection.\nPILLAR 01\nMost parenting advice skips the most important question: why is this happening in the first place? For outside-the-box kids, behavior is never random. It's information — about what their nervous system is carrying, what they can't manage in the moment, and what they need.\nWhen you understand your child's sensory profile and how their nervous system processes the demands of daily life, everything shifts. You stop asking \"Why won't they just listen?\" and start asking \"What is their body telling me right now?\"\nThat one shift — from frustration to curiosity — is where real change begins. Because you can't respond effectively to something you don't understand. Science gives you the foundation to finally understand.\nPILLAR 02\nA child whose nervous system feels safe has access to the parts of the brain needed for cooperation, learning, and growth. A child who doesn't feel safe can't get there — no matter how clear your instructions or consistent your consequences.\nFor outside-the-box kids, this matters even more. Their nervous systems are often working harder just to get through the ordinary demands of a day. The relationship they have with you is one of their most powerful regulatory tools. When that relationship is strong, it becomes a resource they can draw on in hard moments.\nPILLAR 03\nWhen a nervous system is in overload, the prefrontal cortex — where focus, reasoning, and problem-solving live — goes offline. You can't teach in that state. You can only help a child find their way back from it.\nFor outside-the-box kids, dysregulation often hits faster, more intensely, and with less warning. Understanding what pushes your child's system past its limit — and what helps it recover — changes how you show up in the hardest moments.\nAnd regulation starts with you, too. You cannot",
+    "fetched_at": "2026-11-23T18:54:02.155411Z",
+    "snapshot_id": "14fed2e67b98d7f1b26f75e0",
+    "source_type": "static",
+    "url": "https://www.kinspirehealth.com/precision-parenting"
+  },
+  "change_id": "chg-5ce48e3f2224091b56325c0b",
+  "change_type": "updated",
+  "competitor_id": "kinspire",
+  "detected_at": "2026-11-30T19:52:05.356215Z",
+  "diff": "--- before\n+++ after\n@@ -1,36 +1,6 @@\n-01\n+Pillar 01\n Data\n-Understand the \"why\" behind your child's behavior.\n-PRECISION PARENTING™\n-Grounded in occupational therapy and neuropsychology. Powered by AI that creates everything just for your family. So the framework never stays theoretical. It becomes specific, evolving guidance that belongs only to you.\n-Start for freeWHY OUTSIDE-THE-BOX KIDS NEED THEIR OWN FRAMEWORK\n-That's not defiance. That's a nervous system that was never accounted for.\n-Outside-the-box kids aren't wired the way most parenting books assume. Their nervous systems feel more, process differently, and need more support navigating the ordinary demands of daily life. A transition that another child barely notices can send their system into overdrive. A correction that lands cleanly for a neurotypical kid can escalate into a full shutdown.\n-Every major parenting approach — gentle parenting, behaviorism, reward-based systems — was built around a neurotypical developmental baseline. None of them were built around the nervous system science that outside-the-box kids actually need.\n-Precision Parenting™ is the first framework built entirely for parents raising outside-the-box kids.\n-THE CORE BELIEF\n-Most parenting approaches start with the behavior — what the child did, what the parent should do in response. Precision Parenting™ starts one step earlier. It asks: What is this child's body and brain actually responding to right now? What sensory input is overwhelming their system? What regulatory demand is beyond their capacity in this moment?\n-When you can answer those questions, the behavior stops feeling random. The meltdown makes sense. The refusal makes sense. The shutdown makes sense. And when behavior makes sense, you can respond with intention instead of reaction — and build toward something instead of just surviving the moment.\n-THE FIVE PILLARS\n-The foundation behind everything Kinspire teaches — and what we come back to as we support your family.\n-01\n-Understand the \"why\" behind your child's behavior.\n-02\n-Strengthen your relationship with your child.\n-03\n-Support your child's body and mind in everyday functioning.\n-04\n-Adjust support based on your child's capacity.\n-05\n-Value small wins over perfection.\n-PILLAR 01\n-Most parenting advice skips the most important question: why is this happening in the first place? For outside-the-box kids, behavior is never random. It's information — about what their nervous system is carrying, what they can't manage in the moment, and what they need.\n-When you understand your child's sensory profile and how their nervous system processes the demands of daily life, everything shifts. You stop asking \"Why won't they just listen?\" and start asking \"What is their body telling me right now?\"\n-That one shift — from frustration to curiosity — is where real change begins. Because you can't respond effectively to something you don't understand. Science gives you the foundation to finally understand.\n-PILLAR 02\n-A child whose nervous system feels safe has access to the parts of the brain needed for cooperation, learning, and growth. A child who doesn't feel safe can't get there — no matter how clear your instructions or consistent your consequences.\n-For outside-the-box kids, this matters even more. Their nervous systems are often working harder just to get through the ordinary demands of a day. The relationship they have with you is one of their most powerful regulatory tools. When that relationship is strong, it becomes a resource they can draw on in hard moments.\n-PILLAR 03\n-When a nervous system is in overload, the prefrontal cortex — where focus, reasoning, and problem-solving live — goes offline. You can't teach in that state. You can only help a child find their way back from it.\n-For outside-the-box kids, dysregulation often hits faster, more intensely, and with less warning. Understanding what pushes your child's system past its limit — and what helps it recover — changes how you show up in the hardest moments.\n-And regulation starts with you, too. You cannot\n+When you understand the why, you stop guessing and start knowing.\n+Most parenting advice skips the most important question: why is this happening? For outside-the-box kids, behavior is never random. It’s information about what their nervous system is carrying, what they can’t manage right now, and what they need.\n+When you understand your child’s sensory profile and how their nervous system handles the day, everything shifts. You stop asking “Why won’t they just listen?” and start asking “What is their body telling me right now?”\n+That shift, from frustration to curiosity, is where real change begins.",
+  "evidence": [
+    {
+      "evidence_id": "ev-1f9b57c71f99501a6855",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "14fed2e67b98d7f1b26f75e0",
+      "title": "Before snapshot: https://www.kinspirehealth.com/precision-parenting",
+      "type": "snapshot_before",
+      "url": "https://www.kinspirehealth.com/precision-parenting"
+    },
+    {
+      "evidence_id": "ev-1b97257e1c76ca35865a",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "5ce48e3f2224091b56325c0b",
+      "title": "After snapshot: https://www.kinspirehealth.com/precision-parenting",
+      "type": "snapshot_after",
+      "url": "https://www.kinspirehealth.com/precision-parenting"
+    }
+  ],
+  "provenance": {
+    "change_authority": "raw.changes (deterministic snapshot diff)",
+    "competitor_authority": "config/competitors.yaml",
+    "diff_engine": "pipeline/detect/change.py",
+    "raw_evidence_parquet": "data/raw/",
+    "raw_evidence_table": "raw.raw_pages",
+    "snapshot_after": "5ce48e3f2224091b56325c0b",
+    "snapshot_before": "14fed2e67b98d7f1b26f75e0"
+  },
+  "schema_version": 1,
+  "source_id": "src-d10f9bdfd3c85838",
+  "source_type": "static",
+  "url": "https://www.kinspirehealth.com/precision-parenting"
+}

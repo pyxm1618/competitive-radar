@@ -7,7 +7,92 @@
     "raw_evidence": "upstream raw.raw_pages + data/raw/*.parquet",
     "topics": "config/topics.yaml"
   },
-  "before_after": [],
+  "before_after": [
+    {
+      "after": {
+        "after_evidence_id": "ev-1b97257e1c76ca35865a",
+        "before_evidence_id": "ev-1f9b57c71f99501a6855",
+        "captured_at": "2026-11-30T19:52:05.356215Z",
+        "competitor_id": "kinspire",
+        "content_hash": "79f72d90be255e757d2ae58fef25a187d89650940d7214c5d64afa1f7122e391",
+        "evidence_id": "ev-1b97257e1c76ca35865a",
+        "extract": "Pillar 01\nData\nWhen you understand the why, you stop guessing and start knowing.\nMost parenting advice skips the most important question: why is this happening? For outside-the-box kids, behavior is never random. It’s information about what their nervous system is carrying, what they can’t manage right now, and what they need.\nWhen you understand your child’s sensory profile and how their nervous system handles the day, everything shifts. You stop asking “Why won’t they just listen?” and start asking “What is their body telling me right now?”\nThat shift, from frustration to curiosity, is where real change begins.",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "5ce48e3f2224091b56325c0b",
+        "title": "After snapshot: https://www.kinspirehealth.com/precision-parenting",
+        "type": "snapshot_after",
+        "url": "https://www.kinspirehealth.com/precision-parenting",
+        "verification_state": "unverified"
+      },
+      "before": {
+        "after_evidence_id": "ev-1b97257e1c76ca35865a",
+        "before_evidence_id": "ev-1f9b57c71f99501a6855",
+        "captured_at": "2026-11-23T18:54:02.155411Z",
+        "competitor_id": "kinspire",
+        "content_hash": "a51eaeedc6366e8a71e39256ae5db673467a77a184394b9d4ed425713068caf3",
+        "evidence_id": "ev-1f9b57c71f99501a6855",
+        "extract": "01\nData\nUnderstand the \"why\" behind your child's behavior.\nPRECISION PARENTING™\nGrounded in occupational therapy and neuropsychology. Powered by AI that creates everything just for your family. So the framework never stays theoretical. It becomes specific, evolving guidance that belongs only to you.\nStart for freeWHY OUTSIDE-THE-BOX KIDS NEED THEIR OWN FRAMEWORK\nThat's not defiance. That's a nervous system that was never accounted for.\nOutside-the-box kids aren't wired the way most parenting books assume. Their nervous systems feel more, process differently, and need more support navigating the ordinary demands of daily life. A transition that another child barely notices can send their system into overdrive. A correction that lands cleanly for a neurotypical kid can escalate into a full shutdown.\nEvery major parenting approach — gentle parenting, behaviorism, reward-based systems — was built around a neurotypical developmental baseline. None of them were built around the nervous system science that outside-the-box kids actually need.\nPrecision Parenting™ is the first framework built entirely for parents raising outside-the-box kids.\nTHE CORE BELIEF\nMost parenting approaches start with the behavior — what the child did, what the parent should do in response. Precision Parenting™ starts one step earlier. It asks: What is this child's body and brain actually responding to right now? What sensory input is overwhelming their system? What regulatory demand is beyond their capacity in this moment?\nWhen you can answer those questions, the behavior stops feeling random. The meltdown makes sense. The refusal makes sense. The shutdown makes sense. And when behavior makes sense, you can respond with intention instead of reaction — and build toward something instead of just surviving the moment.\nTHE FIVE PILLARS\nThe foundation behind everything Kinspire teaches — and what we come back to as we support your family.\n01\nUnderstand the \"why\" behind your child's behavior.\n02\nStrengthen your relationship with your child.\n03\nSupport your child's body and mind in everyday functioning.\n04\nAdjust support based on your child's capacity.\n05\nValue small wins over perfection.\nPILLAR 01\nMost parenting advice skips the most important question: why is this happening in the first place? For outside-the-box kids, behavior is never random. It's information — about what their nervous system is carrying, what they can't manage in the moment, and what they need.\nWhen you understand your child's sensory profile and how their nervous system processes the demands of daily life, everything shifts. You stop asking \"Why won't they just listen?\" and start asking \"What is their body telling me right now?\"\nThat one shift — from frustration to curiosity — is where real change begins. Because you can't respond effectively to something you don't understand. Science gives you the foundation to finally understand.\nPILLAR 02\nA child whose nervous system feels safe has access to the parts of the brain needed for cooperation, learning, and growth. A child who doesn't feel safe can't get there — no matter how clear your instructions or consistent your consequences.\nFor outside-the-box kids, this matters even more. Their nervous systems are often working harder just to get through the ordinary demands of a day. The relationship they have with you is one of their most powerful regulatory tools. When that relationship is strong, it becomes a resource they can draw on in hard moments.\nPILLAR 03\nWhen a nervous system is in overload, the prefrontal cortex — where focus, reasoning, and problem-solving live — goes offline. You can't teach in that state. You can only help a child find their way back from it.\nFor outside-the-box kids, dysregulation often hits faster, more intensely, and with less warning. Understanding what pushes your child's system past its limit — and what helps it recover — changes how you show up in the hardest moments.\nAnd regulation starts with you, too. You cannot",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "14fed2e67b98d7f1b26f75e0",
+        "title": "Before snapshot: https://www.kinspirehealth.com/precision-parenting",
+        "type": "snapshot_before",
+        "url": "https://www.kinspirehealth.com/precision-parenting",
+        "verification_state": "unverified"
+      },
+      "change_id": "chg-5ce48e3f2224091b56325c0b",
+      "competitor_id": "kinspire",
+      "diff": "--- before\n+++ after\n@@ -1,36 +1,6 @@\n-01\n+Pillar 01\n Data\n-Understand the \"why\" behind your child's behavior.\n-PRECISION PARENTING™\n-Grounded in occupational therapy and neuropsychology. Powered by AI that creates everything just for your family. So the framework never stays theoretical. It becomes specific, evolving guidance that belongs only to you.\n-Start for freeWHY OUTSIDE-THE-BOX KIDS NEED THEIR OWN FRAMEWORK\n-That's not defiance. That's a nervous system that was never accounted for.\n-Outside-the-box kids aren't wired the way most parenting books assume. Their nervous systems feel more, process differently, and need more support navigating the ordinary demands of daily life. A transition that another child barely notices can send their system into overdrive. A correction that lands cleanly for a neurotypical kid can escalate into a full shutdown.\n-Every major parenting approach — gentle parenting, behaviorism, reward-based systems — was built around a neurotypical developmental baseline. None of them were built around the nervous system science that outside-the-box kids actually need.\n-Precision Parenting™ is the first framework built entirely for parents raising outside-the-box kids.\n-THE CORE BELIEF\n-Most parenting approaches start with the behavior — what the child did, what the parent should do in response. Precision Parenting™ starts one step earlier. It asks: What is this child's body and brain actually responding to right now? What sensory input is overwhelming their system? What regulatory demand is beyond their capacity in this moment?\n-When you can answer those questions, the behavior stops feeling random. The meltdown makes sense. The refusal makes sense. The shutdown makes sense. And when behavior makes sense, you can respond with intention instead of reaction — and build toward something instead of just surviving the moment.\n-THE FIVE PILLARS\n-The foundation behind everything Kinspire teaches — and what we come back to as we support your family.\n-01\n-Understand the \"why\" behind your child's behavior.\n-02\n-Strengthen your relationship with your child.\n-03\n-Support your child's body and mind in everyday functioning.\n-04\n-Adjust support based on your child's capacity.\n-05\n-Value small wins over perfection.\n-PILLAR 01\n-Most parenting advice skips the most important question: why is this happening in the first place? For outside-the-box kids, behavior is never random. It's information — about what their nervous system is carrying, what they can't manage in the moment, and what they need.\n-When you understand your child's sensory profile and how their nervous system processes the demands of daily life, everything shifts. You stop asking \"Why won't they just listen?\" and start asking \"What is their body telling me right now?\"\n-That one shift — from frustration to curiosity — is where real change begins. Because you can't respond effectively to something you don't understand. Science gives you the foundation to finally understand.\n-PILLAR 02\n-A child whose nervous system feels safe has access to the parts of the brain needed for cooperation, learning, and growth. A child who doesn't feel safe can't get there — no matter how clear your instructions or consistent your consequences.\n-For outside-the-box kids, this matters even more. Their nervous systems are often working harder just to get through the ordinary demands of a day. The relationship they have with you is one of their most powerful regulatory tools. When that relationship is strong, it becomes a resource they can draw on in hard moments.\n-PILLAR 03\n-When a nervous system is in overload, the prefrontal cortex — where focus, reasoning, and problem-solving live — goes offline. You can't teach in that state. You can only help a child find their way back from it.\n-For outside-the-box kids, dysregulation often hits faster, more intensely, and with less warning. Understanding what pushes your child's system past its limit — and what helps it recover — changes how you show up in the hardest moments.\n-And regulation starts with you, too. You cannot\n+When you understand the why, you stop guessing and start knowing.\n+Most parenting advice skips the most important question: why is this happening? For outside-the-box kids, behavior is never random. It’s information about what their nervous system is carrying, what they can’t manage right now, and what they need.\n+When you understand your child’s sensory profile and how their nervous system handles the day, everything shifts. You stop asking “Why won’t they just listen?” and start asking “What is their body telling me right now?”\n+That shift, from frustration to curiosity, is where real change begins.",
+      "url": "https://www.kinspirehealth.com/precision-parenting"
+    },
+    {
+      "after": {
+        "after_evidence_id": "ev-a6d1841dea237f1e831c",
+        "before_evidence_id": "ev-549a75fc6ccdc892bff4",
+        "captured_at": "2026-11-30T19:51:53.408679Z",
+        "competitor_id": "xiaodu-ai-care",
+        "content_hash": "f25cafc48f7ff79c3e2b8f6e0d3ae3043df31a9df9d96065cae466038658047f",
+        "evidence_id": "ev-a6d1841dea237f1e831c",
+        "extract": "京公网安备 11000002000088号|京ICP备11041704号| ICP| 药品医疗器械网络服务备案|自营医疗器械经营资质|药品网络交易第三方平台备案凭证|新出发京零 字第大120007号\n互联网出版许可证编号新出网证(京)字150号| 出版物经营许可证|违法和不良信息举报电话：4006561155\nCopyright © 2004 - 2019 京东JINGDONG 版权所有|消费者维权热线：4006067733 经营证照 | 医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号 | 营业执照 | 增值电信业务经营许可证",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "df649f2987ebfd30ba20ff3c",
+        "title": "After snapshot: https://xiaodu.jd.com/",
+        "type": "snapshot_after",
+        "url": "https://xiaodu.jd.com/",
+        "verification_state": "unverified"
+      },
+      "before": {
+        "after_evidence_id": "ev-a6d1841dea237f1e831c",
+        "before_evidence_id": "ev-549a75fc6ccdc892bff4",
+        "captured_at": "2026-11-23T18:53:49.530717Z",
+        "competitor_id": "xiaodu-ai-care",
+        "content_hash": "8631e722afd07dc51eb4da826c514d9d72df04f4e892fba1fd86e45fb1532064",
+        "evidence_id": "ev-549a75fc6ccdc892bff4",
+        "extract": "更多导航\n服装城\n食品\n金融\n我的京东\n加载中，请稍候...\n20\n去购物车结算\n加载中，请稍候...\n首页\n全部分类\nAI眼镜\nAI眼镜Pro波士顿黑 光致变色\nAI眼镜Pro 猫眼款 光致变色\n学习机\n学习机T30\n学习机K30焕新版\n学练机焕新版\n学习机Z30\n智能屏\n智能屏X9 Ultra\n智能屏X10 Ultra\n智能屏X10 AI家教版\n智能屏X8 Pro\n智能健康屏京东定制版\n智能屏Mini\n智能屏X9 Pro\n智能屏X9 Pro增强版\n智能屏X10 二代\n智能屏1S Plus\n智能屏X9\n智能屏X7\n闺蜜机\n闺蜜机Ultra\n闺蜜机Pro 4K Max\n闺蜜机Pro 4K Max亲子版\n闺蜜机悦享版\n闺蜜机长续航版\n监控摄像\n智能摄像机C1500 变焦三摄版\n智能摄像机C1200 三摄版\n智能摄像机C800视频通话版\n智能摄像机C800 AI看护版\n智能健身镜\nM30 畅享版\nM30 旗舰版\nS40 畅享版\nS40 旗舰版\n智能音箱\n智能音箱Pro Max\n大金刚\n小度智能音箱Fun\nMate Pro\nMate\nSound 灵动版\nSound 标准版\nSound 奶糖可可\n旗舰版\n随身音箱\nSound Pro灵动版\n智能闹钟\n智能闹钟Pro\n查看所有商品\n学习机\n闺蜜机\n智能屏\n智能健身镜\n智能音箱\n1\n2\n3\n4\n5\n6\n7\n8\n多\n品类齐全，轻松购物\n快\n多仓直发，极速配送\n好\n正品行货，精致服务\n省\n天天低价，畅选无忧\n购物指南\n购物流程\n会员介绍\n生活旅行/团购\n常见问题\n大家电\n联系客服\n配送方式\n上门自提\n211限时达\n配送服务查询\n配送费收取标准\n支付方式\n货到付款\n在线支付\n分期付款\n公司转账\n售后服务\n售后政策\n价格保护\n退款说明\n返修/退换货\n取消订单\n特色服务\n夺宝岛\nDIY装机\n延保服务\n京东E卡\n京东通信\n京鱼座智能\n手机扫一扫，劲爆优惠触手可得！\n商品比较",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "1928697f62115d79f935b8da",
+        "title": "Before snapshot: https://xiaodu.jd.com/",
+        "type": "snapshot_before",
+        "url": "https://xiaodu.jd.com/",
+        "verification_state": "unverified"
+      },
+      "change_id": "chg-df649f2987ebfd30ba20ff3c",
+      "competitor_id": "xiaodu-ai-care",
+      "diff": "--- before\n+++ after\n@@ -1,116 +1,3 @@\n-更多导航\n-服装城\n-食品\n-金融\n-我的京东\n-加载中，请稍候...\n-20\n-去购物车结算\n-加载中，请稍候...\n-首页\n-全部分类\n-AI眼镜\n-AI眼镜Pro波士顿黑 光致变色\n-AI眼镜Pro 猫眼款 光致变色\n-学习机\n-学习机T30\n-学习机K30焕新版\n-学练机焕新版\n-学习机Z30\n-智能屏\n-智能屏X9 Ultra\n-智能屏X10 Ultra\n-智能屏X10 AI家教版\n-智能屏X8 Pro\n-智能健康屏京东定制版\n-智能屏Mini\n-智能屏X9 Pro\n-智能屏X9 Pro增强版\n-智能屏X10 二代\n-智能屏1S Plus\n-智能屏X9\n-智能屏X7\n-闺蜜机\n-闺蜜机Ultra\n-闺蜜机Pro 4K Max\n-闺蜜机Pro 4K Max亲子版\n-闺蜜机悦享版\n-闺蜜机长续航版\n-监控摄像\n-智能摄像机C1500 变焦三摄版\n-智能摄像机C1200 三摄版\n-智能摄像机C800视频通话版\n-智能摄像机C800 AI看护版\n-智能健身镜\n-M30 畅享版\n-M30 旗舰版\n-S40 畅享版\n-S40 旗舰版\n-智能音箱\n-智能音箱Pro Max\n-大金刚\n-小度智能音箱Fun\n-Mate Pro\n-Mate\n-Sound 灵动版\n-Sound 标准版\n-Sound 奶糖可可\n-旗舰版\n-随身音箱\n-Sound Pro灵动版\n-智能闹钟\n-智能闹钟Pro\n-查看所有商品\n-学习机\n-闺蜜机\n-智能屏\n-智能健身镜\n-智能音箱\n-1\n-2\n-3\n-4\n-5\n-6\n-7\n-8\n-多\n-品类齐全，轻松购物\n-快\n-多仓直发，极速配送\n-好\n-正品行货，精致服务\n-省\n-天天低价，畅选无忧\n-购物指南\n-购物流程\n-会员介绍\n-生活旅行/团购\n-常见问题\n-大家电\n-联系客服\n-配送方式\n-上门自提\n-211限时达\n-配送服务查询\n-配送费收取标准\n-支付方式\n-货到付款\n-在线支付\n-分期付款\n-公司转账\n-售后服务\n-售后政策\n-价格保护\n-退款说明\n-返修/退换货\n-取消订单\n-特色服务\n-夺宝岛\n-DIY装机\n-延保服务\n-京东E卡\n-京东通信\n-京鱼座智能\n-手机扫一扫，劲爆优惠触手可得！\n-商品比较\n+京公网安备 11000002000088号|京ICP备11041704号| ICP| 药品医疗器械网络服务备案|自营医疗器械经营资质|药品网络交易第三方平台备案凭证|新出发京零 字第大120007号\n+互联网出版许可证编号新出网证(京)字150号| 出版物经营许可证|违法和不良信息举报电话：4006561155\n+Copyright © 2004 - 2019 京东JINGDONG 版权所有|消费者维权热线：4006067733 经营证照 | 医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号 | 营业执照 | 增值电信业务经营许可证",
+      "url": "https://xiaodu.jd.com/"
+    }
+  ],
   "competitors": [
     {
       "domain": "ecnu.edu.cn",
@@ -472,7 +557,7 @@
     },
     {
       "domain": "xiaodu.jd.com",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "id": "xiaodu-ai-care",
       "industry": "family-ai-hardware",
       "intelligence_count": 0,
@@ -652,7 +737,7 @@
     },
     {
       "domain": "kinspirehealth.com",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "id": "kinspire",
       "industry": "parenting-ai",
       "intelligence_count": 0,
@@ -1564,8 +1649,81 @@
     }
   ],
   "demo": false,
-  "evidence": [],
-  "generated_at": "2026-11-23T18:55:38.845433Z",
+  "evidence": [
+    {
+      "after_evidence_id": "ev-1b97257e1c76ca35865a",
+      "before_evidence_id": "ev-1f9b57c71f99501a6855",
+      "captured_at": "2026-11-23T18:54:02.155411Z",
+      "competitor_id": "kinspire",
+      "content_hash": "a51eaeedc6366e8a71e39256ae5db673467a77a184394b9d4ed425713068caf3",
+      "evidence_id": "ev-1f9b57c71f99501a6855",
+      "extract": "01\nData\nUnderstand the \"why\" behind your child's behavior.\nPRECISION PARENTING™\nGrounded in occupational therapy and neuropsychology. Powered by AI that creates everything just for your family. So the framework never stays theoretical. It becomes specific, evolving guidance that belongs only to you.\nStart for freeWHY OUTSIDE-THE-BOX KIDS NEED THEIR OWN FRAMEWORK\nThat's not defiance. That's a nervous system that was never accounted for.\nOutside-the-box kids aren't wired the way most parenting books assume. Their nervous systems feel more, process differently, and need more support navigating the ordinary demands of daily life. A transition that another child barely notices can send their system into overdrive. A correction that lands cleanly for a neurotypical kid can escalate into a full shutdown.\nEvery major parenting approach — gentle parenting, behaviorism, reward-based systems — was built around a neurotypical developmental baseline. None of them were built around the nervous system science that outside-the-box kids actually need.\nPrecision Parenting™ is the first framework built entirely for parents raising outside-the-box kids.\nTHE CORE BELIEF\nMost parenting approaches start with the behavior — what the child did, what the parent should do in response. Precision Parenting™ starts one step earlier. It asks: What is this child's body and brain actually responding to right now? What sensory input is overwhelming their system? What regulatory demand is beyond their capacity in this moment?\nWhen you can answer those questions, the behavior stops feeling random. The meltdown makes sense. The refusal makes sense. The shutdown makes sense. And when behavior makes sense, you can respond with intention instead of reaction — and build toward something instead of just surviving the moment.\nTHE FIVE PILLARS\nThe foundation behind everything Kinspire teaches — and what we come back to as we support your family.\n01\nUnderstand the \"why\" behind your child's behavior.\n02\nStrengthen your relationship with your child.\n03\nSupport your child's body and mind in everyday functioning.\n04\nAdjust support based on your child's capacity.\n05\nValue small wins over perfection.\nPILLAR 01\nMost parenting advice skips the most important question: why is this happening in the first place? For outside-the-box kids, behavior is never random. It's information — about what their nervous system is carrying, what they can't manage in the moment, and what they need.\nWhen you understand your child's sensory profile and how their nervous system processes the demands of daily life, everything shifts. You stop asking \"Why won't they just listen?\" and start asking \"What is their body telling me right now?\"\nThat one shift — from frustration to curiosity — is where real change begins. Because you can't respond effectively to something you don't understand. Science gives you the foundation to finally understand.\nPILLAR 02\nA child whose nervous system feels safe has access to the parts of the brain needed for cooperation, learning, and growth. A child who doesn't feel safe can't get there — no matter how clear your instructions or consistent your consequences.\nFor outside-the-box kids, this matters even more. Their nervous systems are often working harder just to get through the ordinary demands of a day. The relationship they have with you is one of their most powerful regulatory tools. When that relationship is strong, it becomes a resource they can draw on in hard moments.\nPILLAR 03\nWhen a nervous system is in overload, the prefrontal cortex — where focus, reasoning, and problem-solving live — goes offline. You can't teach in that state. You can only help a child find their way back from it.\nFor outside-the-box kids, dysregulation often hits faster, more intensely, and with less warning. Understanding what pushes your child's system past its limit — and what helps it recover — changes how you show up in the hardest moments.\nAnd regulation starts with you, too. You cannot",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "14fed2e67b98d7f1b26f75e0",
+      "title": "Before snapshot: https://www.kinspirehealth.com/precision-parenting",
+      "type": "snapshot_before",
+      "url": "https://www.kinspirehealth.com/precision-parenting",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-1b97257e1c76ca35865a",
+      "before_evidence_id": "ev-1f9b57c71f99501a6855",
+      "captured_at": "2026-11-30T19:52:05.356215Z",
+      "competitor_id": "kinspire",
+      "content_hash": "79f72d90be255e757d2ae58fef25a187d89650940d7214c5d64afa1f7122e391",
+      "evidence_id": "ev-1b97257e1c76ca35865a",
+      "extract": "Pillar 01\nData\nWhen you understand the why, you stop guessing and start knowing.\nMost parenting advice skips the most important question: why is this happening? For outside-the-box kids, behavior is never random. It’s information about what their nervous system is carrying, what they can’t manage right now, and what they need.\nWhen you understand your child’s sensory profile and how their nervous system handles the day, everything shifts. You stop asking “Why won’t they just listen?” and start asking “What is their body telling me right now?”\nThat shift, from frustration to curiosity, is where real change begins.",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "5ce48e3f2224091b56325c0b",
+      "title": "After snapshot: https://www.kinspirehealth.com/precision-parenting",
+      "type": "snapshot_after",
+      "url": "https://www.kinspirehealth.com/precision-parenting",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-a6d1841dea237f1e831c",
+      "before_evidence_id": "ev-549a75fc6ccdc892bff4",
+      "captured_at": "2026-11-23T18:53:49.530717Z",
+      "competitor_id": "xiaodu-ai-care",
+      "content_hash": "8631e722afd07dc51eb4da826c514d9d72df04f4e892fba1fd86e45fb1532064",
+      "evidence_id": "ev-549a75fc6ccdc892bff4",
+      "extract": "更多导航\n服装城\n食品\n金融\n我的京东\n加载中，请稍候...\n20\n去购物车结算\n加载中，请稍候...\n首页\n全部分类\nAI眼镜\nAI眼镜Pro波士顿黑 光致变色\nAI眼镜Pro 猫眼款 光致变色\n学习机\n学习机T30\n学习机K30焕新版\n学练机焕新版\n学习机Z30\n智能屏\n智能屏X9 Ultra\n智能屏X10 Ultra\n智能屏X10 AI家教版\n智能屏X8 Pro\n智能健康屏京东定制版\n智能屏Mini\n智能屏X9 Pro\n智能屏X9 Pro增强版\n智能屏X10 二代\n智能屏1S Plus\n智能屏X9\n智能屏X7\n闺蜜机\n闺蜜机Ultra\n闺蜜机Pro 4K Max\n闺蜜机Pro 4K Max亲子版\n闺蜜机悦享版\n闺蜜机长续航版\n监控摄像\n智能摄像机C1500 变焦三摄版\n智能摄像机C1200 三摄版\n智能摄像机C800视频通话版\n智能摄像机C800 AI看护版\n智能健身镜\nM30 畅享版\nM30 旗舰版\nS40 畅享版\nS40 旗舰版\n智能音箱\n智能音箱Pro Max\n大金刚\n小度智能音箱Fun\nMate Pro\nMate\nSound 灵动版\nSound 标准版\nSound 奶糖可可\n旗舰版\n随身音箱\nSound Pro灵动版\n智能闹钟\n智能闹钟Pro\n查看所有商品\n学习机\n闺蜜机\n智能屏\n智能健身镜\n智能音箱\n1\n2\n3\n4\n5\n6\n7\n8\n多\n品类齐全，轻松购物\n快\n多仓直发，极速配送\n好\n正品行货，精致服务\n省\n天天低价，畅选无忧\n购物指南\n购物流程\n会员介绍\n生活旅行/团购\n常见问题\n大家电\n联系客服\n配送方式\n上门自提\n211限时达\n配送服务查询\n配送费收取标准\n支付方式\n货到付款\n在线支付\n分期付款\n公司转账\n售后服务\n售后政策\n价格保护\n退款说明\n返修/退换货\n取消订单\n特色服务\n夺宝岛\nDIY装机\n延保服务\n京东E卡\n京东通信\n京鱼座智能\n手机扫一扫，劲爆优惠触手可得！\n商品比较",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "1928697f62115d79f935b8da",
+      "title": "Before snapshot: https://xiaodu.jd.com/",
+      "type": "snapshot_before",
+      "url": "https://xiaodu.jd.com/",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-a6d1841dea237f1e831c",
+      "before_evidence_id": "ev-549a75fc6ccdc892bff4",
+      "captured_at": "2026-11-30T19:51:53.408679Z",
+      "competitor_id": "xiaodu-ai-care",
+      "content_hash": "f25cafc48f7ff79c3e2b8f6e0d3ae3043df31a9df9d96065cae466038658047f",
+      "evidence_id": "ev-a6d1841dea237f1e831c",
+      "extract": "京公网安备 11000002000088号|京ICP备11041704号| ICP| 药品医疗器械网络服务备案|自营医疗器械经营资质|药品网络交易第三方平台备案凭证|新出发京零 字第大120007号\n互联网出版许可证编号新出网证(京)字150号| 出版物经营许可证|违法和不良信息举报电话：4006561155\nCopyright © 2004 - 2019 京东JINGDONG 版权所有|消费者维权热线：4006067733 经营证照 | 医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号 | 营业执照 | 增值电信业务经营许可证",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "df649f2987ebfd30ba20ff3c",
+      "title": "After snapshot: https://xiaodu.jd.com/",
+      "type": "snapshot_after",
+      "url": "https://xiaodu.jd.com/",
+      "verification_state": "unverified"
+    }
+  ],
+  "generated_at": "2026-11-30T19:53:57.894996Z",
   "intelligence": [],
   "manual_research": [
     {
@@ -1972,10 +2130,10 @@
     }
   ],
   "summary": {
-    "detected_changes": 0,
+    "detected_changes": 2,
     "important_changes": 0,
     "manual_research_requests": 11,
-    "pending_intelligence": 0,
+    "pending_intelligence": 2,
     "tracked_competitors": 55,
     "tracked_sources": 98
   },
@@ -2096,8 +2254,8 @@
     "important_changes": 0,
     "manual_research_needed": 11,
     "top_changes": [],
-    "total_changes": 0,
-    "week_end": "2026-11-24",
-    "week_start": "2026-11-16"
+    "total_changes": 2,
+    "week_end": "2026-12-01",
+    "week_start": "2026-11-23"
   }
 }

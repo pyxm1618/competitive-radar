@@ -1,0 +1,59 @@
+{
+  "after_snapshot": {
+    "content_hash": "f25cafc48f7ff79c3e2b8f6e0d3ae3043df31a9df9d96065cae466038658047f",
+    "extract": "京公网安备 11000002000088号|京ICP备11041704号| ICP| 药品医疗器械网络服务备案|自营医疗器械经营资质|药品网络交易第三方平台备案凭证|新出发京零 字第大120007号\n互联网出版许可证编号新出网证(京)字150号| 出版物经营许可证|违法和不良信息举报电话：4006561155\nCopyright © 2004 - 2019 京东JINGDONG 版权所有|消费者维权热线：4006067733 经营证照 | 医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号 | 营业执照 | 增值电信业务经营许可证",
+    "fetched_at": "2026-11-30T19:51:53.408679Z",
+    "snapshot_id": "df649f2987ebfd30ba20ff3c",
+    "source_type": "static",
+    "url": "https://xiaodu.jd.com/"
+  },
+  "analysis_status": "pending",
+  "before_snapshot": {
+    "content_hash": "8631e722afd07dc51eb4da826c514d9d72df04f4e892fba1fd86e45fb1532064",
+    "extract": "更多导航\n服装城\n食品\n金融\n我的京东\n加载中，请稍候...\n20\n去购物车结算\n加载中，请稍候...\n首页\n全部分类\nAI眼镜\nAI眼镜Pro波士顿黑 光致变色\nAI眼镜Pro 猫眼款 光致变色\n学习机\n学习机T30\n学习机K30焕新版\n学练机焕新版\n学习机Z30\n智能屏\n智能屏X9 Ultra\n智能屏X10 Ultra\n智能屏X10 AI家教版\n智能屏X8 Pro\n智能健康屏京东定制版\n智能屏Mini\n智能屏X9 Pro\n智能屏X9 Pro增强版\n智能屏X10 二代\n智能屏1S Plus\n智能屏X9\n智能屏X7\n闺蜜机\n闺蜜机Ultra\n闺蜜机Pro 4K Max\n闺蜜机Pro 4K Max亲子版\n闺蜜机悦享版\n闺蜜机长续航版\n监控摄像\n智能摄像机C1500 变焦三摄版\n智能摄像机C1200 三摄版\n智能摄像机C800视频通话版\n智能摄像机C800 AI看护版\n智能健身镜\nM30 畅享版\nM30 旗舰版\nS40 畅享版\nS40 旗舰版\n智能音箱\n智能音箱Pro Max\n大金刚\n小度智能音箱Fun\nMate Pro\nMate\nSound 灵动版\nSound 标准版\nSound 奶糖可可\n旗舰版\n随身音箱\nSound Pro灵动版\n智能闹钟\n智能闹钟Pro\n查看所有商品\n学习机\n闺蜜机\n智能屏\n智能健身镜\n智能音箱\n1\n2\n3\n4\n5\n6\n7\n8\n多\n品类齐全，轻松购物\n快\n多仓直发，极速配送\n好\n正品行货，精致服务\n省\n天天低价，畅选无忧\n购物指南\n购物流程\n会员介绍\n生活旅行/团购\n常见问题\n大家电\n联系客服\n配送方式\n上门自提\n211限时达\n配送服务查询\n配送费收取标准\n支付方式\n货到付款\n在线支付\n分期付款\n公司转账\n售后服务\n售后政策\n价格保护\n退款说明\n返修/退换货\n取消订单\n特色服务\n夺宝岛\nDIY装机\n延保服务\n京东E卡\n京东通信\n京鱼座智能\n手机扫一扫，劲爆优惠触手可得！\n商品比较",
+    "fetched_at": "2026-11-23T18:53:49.530717Z",
+    "snapshot_id": "1928697f62115d79f935b8da",
+    "source_type": "static",
+    "url": "https://xiaodu.jd.com/"
+  },
+  "change_id": "chg-df649f2987ebfd30ba20ff3c",
+  "change_type": "updated",
+  "competitor_id": "xiaodu-ai-care",
+  "detected_at": "2026-11-30T19:51:53.408679Z",
+  "diff": "--- before\n+++ after\n@@ -1,116 +1,3 @@\n-更多导航\n-服装城\n-食品\n-金融\n-我的京东\n-加载中，请稍候...\n-20\n-去购物车结算\n-加载中，请稍候...\n-首页\n-全部分类\n-AI眼镜\n-AI眼镜Pro波士顿黑 光致变色\n-AI眼镜Pro 猫眼款 光致变色\n-学习机\n-学习机T30\n-学习机K30焕新版\n-学练机焕新版\n-学习机Z30\n-智能屏\n-智能屏X9 Ultra\n-智能屏X10 Ultra\n-智能屏X10 AI家教版\n-智能屏X8 Pro\n-智能健康屏京东定制版\n-智能屏Mini\n-智能屏X9 Pro\n-智能屏X9 Pro增强版\n-智能屏X10 二代\n-智能屏1S Plus\n-智能屏X9\n-智能屏X7\n-闺蜜机\n-闺蜜机Ultra\n-闺蜜机Pro 4K Max\n-闺蜜机Pro 4K Max亲子版\n-闺蜜机悦享版\n-闺蜜机长续航版\n-监控摄像\n-智能摄像机C1500 变焦三摄版\n-智能摄像机C1200 三摄版\n-智能摄像机C800视频通话版\n-智能摄像机C800 AI看护版\n-智能健身镜\n-M30 畅享版\n-M30 旗舰版\n-S40 畅享版\n-S40 旗舰版\n-智能音箱\n-智能音箱Pro Max\n-大金刚\n-小度智能音箱Fun\n-Mate Pro\n-Mate\n-Sound 灵动版\n-Sound 标准版\n-Sound 奶糖可可\n-旗舰版\n-随身音箱\n-Sound Pro灵动版\n-智能闹钟\n-智能闹钟Pro\n-查看所有商品\n-学习机\n-闺蜜机\n-智能屏\n-智能健身镜\n-智能音箱\n-1\n-2\n-3\n-4\n-5\n-6\n-7\n-8\n-多\n-品类齐全，轻松购物\n-快\n-多仓直发，极速配送\n-好\n-正品行货，精致服务\n-省\n-天天低价，畅选无忧\n-购物指南\n-购物流程\n-会员介绍\n-生活旅行/团购\n-常见问题\n-大家电\n-联系客服\n-配送方式\n-上门自提\n-211限时达\n-配送服务查询\n-配送费收取标准\n-支付方式\n-货到付款\n-在线支付\n-分期付款\n-公司转账\n-售后服务\n-售后政策\n-价格保护\n-退款说明\n-返修/退换货\n-取消订单\n-特色服务\n-夺宝岛\n-DIY装机\n-延保服务\n-京东E卡\n-京东通信\n-京鱼座智能\n-手机扫一扫，劲爆优惠触手可得！\n-商品比较\n+京公网安备 11000002000088号|京ICP备11041704号| ICP| 药品医疗器械网络服务备案|自营医疗器械经营资质|药品网络交易第三方平台备案凭证|新出发京零 字第大120007号\n+互联网出版许可证编号新出网证(京)字150号| 出版物经营许可证|违法和不良信息举报电话：4006561155\n+Copyright © 2004 - 2019 京东JINGDONG 版权所有|消费者维权热线：4006067733 经营证照 | 医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号 | 营业执照 | 增值电信业务经营许可证",
+  "evidence": [
+    {
+      "evidence_id": "ev-549a75fc6ccdc892bff4",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "1928697f62115d79f935b8da",
+      "title": "Before snapshot: https://xiaodu.jd.com/",
+      "type": "snapshot_before",
+      "url": "https://xiaodu.jd.com/"
+    },
+    {
+      "evidence_id": "ev-a6d1841dea237f1e831c",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "df649f2987ebfd30ba20ff3c",
+      "title": "After snapshot: https://xiaodu.jd.com/",
+      "type": "snapshot_after",
+      "url": "https://xiaodu.jd.com/"
+    }
+  ],
+  "provenance": {
+    "change_authority": "raw.changes (deterministic snapshot diff)",
+    "competitor_authority": "config/competitors.yaml",
+    "diff_engine": "pipeline/detect/change.py",
+    "raw_evidence_parquet": "data/raw/",
+    "raw_evidence_table": "raw.raw_pages",
+    "snapshot_after": "df649f2987ebfd30ba20ff3c",
+    "snapshot_before": "1928697f62115d79f935b8da"
+  },
+  "schema_version": 1,
+  "source_id": "src-2387e9001b0f4b4d",
+  "source_type": "static",
+  "url": "https://xiaodu.jd.com/"
+}
