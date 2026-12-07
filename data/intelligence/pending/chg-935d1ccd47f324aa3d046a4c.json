@@ -1,0 +1,59 @@
+{
+  "after_snapshot": {
+    "content_hash": "60a40a79dc153f91725a0099fbade25e009f758229fc98922264b75391198f15",
+    "extract": "Please wait. This page will refresh automatically.\nEnable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+    "fetched_at": "2026-12-07T20:25:02.859900Z",
+    "snapshot_id": "935d1ccd47f324aa3d046a4c",
+    "source_type": "static",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+  },
+  "analysis_status": "pending",
+  "before_snapshot": {
+    "content_hash": "f193d0de906419650acf171625dbd67f88f297290893b5473e1d8365c03d4b59",
+    "extract": "Cookies must be enabled\nEnable cookies for\npubmed.ncbi.nlm.nih.gov\nand reload this page to continue.",
+    "fetched_at": "2026-11-30T19:51:45.009182Z",
+    "snapshot_id": "248405d633c5bfae5e2bd092",
+    "source_type": "static",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+  },
+  "change_id": "chg-935d1ccd47f324aa3d046a4c",
+  "change_type": "updated",
+  "competitor_id": "paicoach",
+  "detected_at": "2026-12-07T20:25:02.859900Z",
+  "diff": "--- before\n+++ after\n@@ -1,4 +1,2 @@\n-Cookies must be enabled\n-Enable cookies for\n-pubmed.ncbi.nlm.nih.gov\n-and reload this page to continue.\n+Please wait. This page will refresh automatically.\n+Enable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+  "evidence": [
+    {
+      "evidence_id": "ev-0fa97f4846feebe5fb39",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "248405d633c5bfae5e2bd092",
+      "title": "Before snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+      "type": "snapshot_before",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+    },
+    {
+      "evidence_id": "ev-cf40c8b709d8f64ecc69",
+      "file_path": null,
+      "kind": "raw",
+      "note": "Reference into upstream raw.raw_pages / data/raw/*.parquet; not a copy of the raw evidence.",
+      "snapshot_ref": "935d1ccd47f324aa3d046a4c",
+      "title": "After snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+      "type": "snapshot_after",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+    }
+  ],
+  "provenance": {
+    "change_authority": "raw.changes (deterministic snapshot diff)",
+    "competitor_authority": "config/competitors.yaml",
+    "diff_engine": "pipeline/detect/change.py",
+    "raw_evidence_parquet": "data/raw/",
+    "raw_evidence_table": "raw.raw_pages",
+    "snapshot_after": "935d1ccd47f324aa3d046a4c",
+    "snapshot_before": "248405d633c5bfae5e2bd092"
+  },
+  "schema_version": 1,
+  "source_id": "src-e231ed84b5c6bf90",
+  "source_type": "static",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+}

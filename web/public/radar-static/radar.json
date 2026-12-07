@@ -10,9 +10,51 @@
   "before_after": [
     {
       "after": {
+        "after_evidence_id": "ev-3f2b4dd91c63bf948979",
+        "before_evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+        "captured_at": "2026-12-07T20:25:20.408531Z",
+        "competitor_id": "daily-growth",
+        "content_hash": "60a40a79dc153f91725a0099fbade25e009f758229fc98922264b75391198f15",
+        "evidence_id": "ev-3f2b4dd91c63bf948979",
+        "extract": "Please wait. This page will refresh automatically.\nEnable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "4dd00ecadbc08229d4e1dd34",
+        "title": "After snapshot: https://pubmed.ncbi.nlm.nih.gov/42735383/",
+        "type": "snapshot_after",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42735383/",
+        "verification_state": "unverified"
+      },
+      "before": {
+        "after_evidence_id": "ev-3f2b4dd91c63bf948979",
+        "before_evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+        "captured_at": "2026-11-30T19:52:02.901821Z",
+        "competitor_id": "daily-growth",
+        "content_hash": "f193d0de906419650acf171625dbd67f88f297290893b5473e1d8365c03d4b59",
+        "evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+        "extract": "Cookies must be enabled\nEnable cookies for\npubmed.ncbi.nlm.nih.gov\nand reload this page to continue.",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "f778d301eeebaca3b1deae5c",
+        "title": "Before snapshot: https://pubmed.ncbi.nlm.nih.gov/42735383/",
+        "type": "snapshot_before",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42735383/",
+        "verification_state": "unverified"
+      },
+      "change_id": "chg-4dd00ecadbc08229d4e1dd34",
+      "competitor_id": "daily-growth",
+      "diff": "--- before\n+++ after\n@@ -1,4 +1,2 @@\n-Cookies must be enabled\n-Enable cookies for\n-pubmed.ncbi.nlm.nih.gov\n-and reload this page to continue.\n+Please wait. This page will refresh automatically.\n+Enable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735383/"
+    },
+    {
+      "after": {
         "after_evidence_id": "ev-1b97257e1c76ca35865a",
         "before_evidence_id": "ev-1f9b57c71f99501a6855",
-        "captured_at": "2026-11-30T19:52:05.356215Z",
+        "captured_at": "2026-12-07T20:25:23.662694Z",
         "competitor_id": "kinspire",
         "content_hash": "79f72d90be255e757d2ae58fef25a187d89650940d7214c5d64afa1f7122e391",
         "evidence_id": "ev-1b97257e1c76ca35865a",
@@ -52,9 +94,51 @@
     },
     {
       "after": {
+        "after_evidence_id": "ev-cf40c8b709d8f64ecc69",
+        "before_evidence_id": "ev-0fa97f4846feebe5fb39",
+        "captured_at": "2026-12-07T20:25:02.859900Z",
+        "competitor_id": "paicoach",
+        "content_hash": "60a40a79dc153f91725a0099fbade25e009f758229fc98922264b75391198f15",
+        "evidence_id": "ev-cf40c8b709d8f64ecc69",
+        "extract": "Please wait. This page will refresh automatically.\nEnable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "935d1ccd47f324aa3d046a4c",
+        "title": "After snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+        "type": "snapshot_after",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/",
+        "verification_state": "unverified"
+      },
+      "before": {
+        "after_evidence_id": "ev-cf40c8b709d8f64ecc69",
+        "before_evidence_id": "ev-0fa97f4846feebe5fb39",
+        "captured_at": "2026-11-30T19:51:45.009182Z",
+        "competitor_id": "paicoach",
+        "content_hash": "f193d0de906419650acf171625dbd67f88f297290893b5473e1d8365c03d4b59",
+        "evidence_id": "ev-0fa97f4846feebe5fb39",
+        "extract": "Cookies must be enabled\nEnable cookies for\npubmed.ncbi.nlm.nih.gov\nand reload this page to continue.",
+        "file_path": null,
+        "image_path": null,
+        "intelligence_ids": [],
+        "kind": "raw",
+        "snapshot_ref": "248405d633c5bfae5e2bd092",
+        "title": "Before snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+        "type": "snapshot_before",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/",
+        "verification_state": "unverified"
+      },
+      "change_id": "chg-935d1ccd47f324aa3d046a4c",
+      "competitor_id": "paicoach",
+      "diff": "--- before\n+++ after\n@@ -1,4 +1,2 @@\n-Cookies must be enabled\n-Enable cookies for\n-pubmed.ncbi.nlm.nih.gov\n-and reload this page to continue.\n+Please wait. This page will refresh automatically.\n+Enable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/"
+    },
+    {
+      "after": {
         "after_evidence_id": "ev-a6d1841dea237f1e831c",
         "before_evidence_id": "ev-549a75fc6ccdc892bff4",
-        "captured_at": "2026-11-30T19:51:53.408679Z",
+        "captured_at": "2026-12-07T20:25:09.747518Z",
         "competitor_id": "xiaodu-ai-care",
         "content_hash": "f25cafc48f7ff79c3e2b8f6e0d3ae3043df31a9df9d96065cae466038658047f",
         "evidence_id": "ev-a6d1841dea237f1e831c",
@@ -441,7 +525,7 @@
     },
     {
       "domain": "link.springer.com",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "id": "paicoach",
       "industry": "research-prototype",
       "intelligence_count": 0,
@@ -679,7 +763,7 @@
     },
     {
       "domain": "pediatrics.jmir.org",
-      "evidence_count": 0,
+      "evidence_count": 2,
       "id": "daily-growth",
       "industry": "research-prototype",
       "intelligence_count": 0,
@@ -1651,6 +1735,42 @@
   "demo": false,
   "evidence": [
     {
+      "after_evidence_id": "ev-3f2b4dd91c63bf948979",
+      "before_evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+      "captured_at": "2026-11-30T19:52:02.901821Z",
+      "competitor_id": "daily-growth",
+      "content_hash": "f193d0de906419650acf171625dbd67f88f297290893b5473e1d8365c03d4b59",
+      "evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+      "extract": "Cookies must be enabled\nEnable cookies for\npubmed.ncbi.nlm.nih.gov\nand reload this page to continue.",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "f778d301eeebaca3b1deae5c",
+      "title": "Before snapshot: https://pubmed.ncbi.nlm.nih.gov/42735383/",
+      "type": "snapshot_before",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735383/",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-3f2b4dd91c63bf948979",
+      "before_evidence_id": "ev-ef7c5dd5ae4edb88c3a9",
+      "captured_at": "2026-12-07T20:25:20.408531Z",
+      "competitor_id": "daily-growth",
+      "content_hash": "60a40a79dc153f91725a0099fbade25e009f758229fc98922264b75391198f15",
+      "evidence_id": "ev-3f2b4dd91c63bf948979",
+      "extract": "Please wait. This page will refresh automatically.\nEnable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "4dd00ecadbc08229d4e1dd34",
+      "title": "After snapshot: https://pubmed.ncbi.nlm.nih.gov/42735383/",
+      "type": "snapshot_after",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735383/",
+      "verification_state": "unverified"
+    },
+    {
       "after_evidence_id": "ev-1b97257e1c76ca35865a",
       "before_evidence_id": "ev-1f9b57c71f99501a6855",
       "captured_at": "2026-11-23T18:54:02.155411Z",
@@ -1671,7 +1791,7 @@
     {
       "after_evidence_id": "ev-1b97257e1c76ca35865a",
       "before_evidence_id": "ev-1f9b57c71f99501a6855",
-      "captured_at": "2026-11-30T19:52:05.356215Z",
+      "captured_at": "2026-12-07T20:25:23.662694Z",
       "competitor_id": "kinspire",
       "content_hash": "79f72d90be255e757d2ae58fef25a187d89650940d7214c5d64afa1f7122e391",
       "evidence_id": "ev-1b97257e1c76ca35865a",
@@ -1684,6 +1804,42 @@
       "title": "After snapshot: https://www.kinspirehealth.com/precision-parenting",
       "type": "snapshot_after",
       "url": "https://www.kinspirehealth.com/precision-parenting",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-cf40c8b709d8f64ecc69",
+      "before_evidence_id": "ev-0fa97f4846feebe5fb39",
+      "captured_at": "2026-11-30T19:51:45.009182Z",
+      "competitor_id": "paicoach",
+      "content_hash": "f193d0de906419650acf171625dbd67f88f297290893b5473e1d8365c03d4b59",
+      "evidence_id": "ev-0fa97f4846feebe5fb39",
+      "extract": "Cookies must be enabled\nEnable cookies for\npubmed.ncbi.nlm.nih.gov\nand reload this page to continue.",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "248405d633c5bfae5e2bd092",
+      "title": "Before snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+      "type": "snapshot_before",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/",
+      "verification_state": "unverified"
+    },
+    {
+      "after_evidence_id": "ev-cf40c8b709d8f64ecc69",
+      "before_evidence_id": "ev-0fa97f4846feebe5fb39",
+      "captured_at": "2026-12-07T20:25:02.859900Z",
+      "competitor_id": "paicoach",
+      "content_hash": "60a40a79dc153f91725a0099fbade25e009f758229fc98922264b75391198f15",
+      "evidence_id": "ev-cf40c8b709d8f64ecc69",
+      "extract": "Please wait. This page will refresh automatically.\nEnable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue.",
+      "file_path": null,
+      "image_path": null,
+      "intelligence_ids": [],
+      "kind": "raw",
+      "snapshot_ref": "935d1ccd47f324aa3d046a4c",
+      "title": "After snapshot: https://pubmed.ncbi.nlm.nih.gov/42726183/",
+      "type": "snapshot_after",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726183/",
       "verification_state": "unverified"
     },
     {
@@ -1707,7 +1863,7 @@
     {
       "after_evidence_id": "ev-a6d1841dea237f1e831c",
       "before_evidence_id": "ev-549a75fc6ccdc892bff4",
-      "captured_at": "2026-11-30T19:51:53.408679Z",
+      "captured_at": "2026-12-07T20:25:09.747518Z",
       "competitor_id": "xiaodu-ai-care",
       "content_hash": "f25cafc48f7ff79c3e2b8f6e0d3ae3043df31a9df9d96065cae466038658047f",
       "evidence_id": "ev-a6d1841dea237f1e831c",
@@ -1723,7 +1879,7 @@
       "verification_state": "unverified"
     }
   ],
-  "generated_at": "2026-11-30T19:53:57.894996Z",
+  "generated_at": "2026-12-07T20:27:09.587746Z",
   "intelligence": [],
   "manual_research": [
     {
@@ -2130,10 +2286,10 @@
     }
   ],
   "summary": {
-    "detected_changes": 2,
+    "detected_changes": 4,
     "important_changes": 0,
     "manual_research_requests": 11,
-    "pending_intelligence": 2,
+    "pending_intelligence": 4,
     "tracked_competitors": 55,
     "tracked_sources": 98
   },
@@ -2254,8 +2410,8 @@
     "important_changes": 0,
     "manual_research_needed": 11,
     "top_changes": [],
-    "total_changes": 2,
-    "week_end": "2026-12-01",
-    "week_start": "2026-11-23"
+    "total_changes": 4,
+    "week_end": "2026-12-08",
+    "week_start": "2026-11-30"
   }
 }
